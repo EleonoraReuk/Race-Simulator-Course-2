@@ -1,0 +1,18 @@
+﻿  dllmain.cpp
+  GroundTransport.cpp
+  AirTransport.cpp
+  Camel.cpp
+  FastCamel.cpp
+  Centaur.cpp
+  Boots.cpp
+  MagicCarpet.cpp
+  Eagle.cpp
+  Broom.cpp
+  Race.cpp
+  GroundRace.cpp
+  AirRace.cpp
+  MixedRace.cpp
+  Transport.cpp
+  Создание кода...
+     Создается библиотека C:\Users\user\OneDrive\Desktop\Учёба\Нетология\Race Simulator\RaceLibrary\x64\Debug\RaceLibrary.lib и объект C:\Users\user\OneDrive\Desktop\Учёба\Нетология\Race Simulator\RaceLibrary\x64\Debug\RaceLibrary.exp
+  RaceLibrary.vcxproj -> C:\Users\user\OneDrive\Desktop\Учёба\Нетология\Race Simulator\RaceLibrary\x64\Debug\RaceLibrary.dll
